@@ -14,14 +14,14 @@
   ],
   "estratto": {
     "repository": "https://github.com/Italian-Builders-Org/DoveVannoINostriSoldi",
-    "commit": "498e148bacc5f1c4475755a64cd2b3ce90a48eb6",
+    "commit": "d357b48b3795f64a4df4d4558af9e798ae9a7fca",
     "file": [
       {
         "percorso": "src/data/generated/integrated/rows/pnrr-progetti.part-*.jsonl.gz"
       }
     ]
   },
-  "generato": "2026-12-07T16:42:50.972Z",
+  "generato": "2026-12-14T22:01:04.863Z",
   "dataEstrazione": "13/06/2026",
   "progetti": [
     {
